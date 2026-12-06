@@ -1,8 +1,8 @@
 # Problem 5 – Autonomous Portfolio Management System
 
-**Candidate Name:** [Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
-**GitHub Repository Link:** [URL]
+**Candidate Name:** Arjun Rahul Ghungrud
+**Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE10411
+**GitHub Repository Link:** https://github.com/Arjun-Ghungrud/yubi-challenge-5
 **Target Commit Hash:** [7–40 char SHA]
 
 ## 1. Problem Definition
