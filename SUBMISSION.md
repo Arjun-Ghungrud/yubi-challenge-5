@@ -1,9 +1,9 @@
 # Problem 5 – Autonomous Portfolio Management System
 
 **Candidate Name:** Arjun Rahul Ghungrud
-**Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE10411
+**Institution:** Vellore Institute of Technology
+**Roll/Registration No.:** 23BCE10411
 **GitHub Repository Link:** https://github.com/Arjun-Ghungrud/yubi-challenge-5
-**Target Commit Hash:** [7–40 char SHA]
 
 ## 1. Problem Definition
 Manage 50 client accounts for a simulated two years (504 trading days) with zero compliance breaches and zero unsuitable trades. Each client has a hard Investment Policy Statement (IPS): risk tolerance, exclusions, credit floor, position/sector caps, asset-class bands, liquidity buffer. Breaches also arise passively (price moves), from client events and from stress, so the goal needs prevention, repair and proof.
